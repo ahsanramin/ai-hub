@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+    --color-primary: #dc2626;
+    --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+    * {
+        scroll-behavior: smooth;
+    }
+    /* Light Mode Defaults */
+    body {
+        @apply bg-white text-zinc-900 transition-colors duration-300 antialiased;
+    }
+    /* Dark Mode Override (Written in standard CSS to avoid v4 @apply bug) */
+    .dark body {
+        @apply bg-zinc-950 text-zinc-100;
+    }
+    /* Scrollbar Styles */
+     ::-webkit-scrollbar {
+        width: 8px;
+    }
+     ::-webkit-scrollbar-track {
+        @apply bg-zinc-100;
+    }
+    .dark ::-webkit-scrollbar-track {
+        @apply bg-zinc-900;
+    }
+     ::-webkit-scrollbar-thumb {
+        @apply bg-red-500 rounded-full;
+    }
+}

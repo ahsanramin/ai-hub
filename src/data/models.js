@@ -1,0 +1,13 @@
+export const models = [
+    { id: 1, title: "ChatGPT", description: "The world's most popular AI assistant.\nVersatile for writing, coding, and reasoning.", price: 20, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtz9CtrogmXsW4r4Jid9tPl0d8MKd-LYsGzkhUEElCdA&s=10", status: "popular" },
+    { id: 2, title: "Grok", description: "Built by xAI with real-time knowledge.\nHelpful, witty, and truth-seeking.", price: 30, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrRpjFvGSU7yF76NTutVn862HlCgxvPdmJqcie_uoOzA&s=10", status: "favourite" },
+    { id: 3, title: "DeepSeek", description: "Powerful open-source focused AI.\nExcellent at coding, math, and reasoning.", price: 0, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTchwHsDalWA0xWZu_GUrHQ554AzEujjV4V8irVke7l8g&s=10", status: "mostwanted" },
+    { id: 4, title: "Claude", description: "Anthropic's thoughtful and safe AI.\nBest for long-context writing.", price: 20, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV1lN7rC_mCWUKlc0eeXAJl_5Dy45oPWrqlqtJnlsjxA&s=10", status: "favourite" },
+    { id: 5, title: "Gemini", description: "Google's advanced multimodal AI.\nDeep Google ecosystem integration.", price: 20, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjlwW4f58joL6eSOlSx1F6qJKn0M9W1KJ5ZYk82_MOcA&s=10", status: "popular" },
+    { id: 6, title: "Kimi", description: "Moonshot AI's fast and intelligent model.\nExcellent long-context handling.", price: 0, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh5fas_mmAEddXBphNridMZvcSpUbZNHnTNptpBmPnaQ&s=10", status: "mostwanted" },
+    { id: 7, title: "Mistral", description: "European AI known for efficient models.\nStrong performance in coding tasks.", price: 20, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSsTUO_Egh_kdVzSk8vLe4khwNye5SZR_ORSbpprM_Xw&s", status: "popular" },
+    { id: 8, title: "Perplexity", description: "AI-powered search engine.\nReal-time web with accurate sources.", price: 20, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO7QTngS1ihd-AAVLcDBjUt6QskTHYrqfJHIm0_4QZ3Q&s=10", status: "favourite" },
+    { id: 9, title: "Copilot", description: "Microsoft's AI assistant.\nIntegrated across Windows and Office.", price: 0, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRd6mKWLll4ptVYNl-W_sKwcoL0diWaxMW31tUp9cEkg&s", status: "popular" },
+    { id: 10, title: "Qwen", description: "Alibaba's high-performing AI.\nExcellent multilingual support.", price: 0, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREFp48o97medhKJzmDWWdvU9fi6YcqWw_LD3bQq-pACQ&s=10", status: "mostwanted" },
+
+];
